@@ -426,6 +426,15 @@ h1 {
   margin-top: 7px;
 }
 
+.legal-card code {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--primary-soft);
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+}
+
 .callout {
   margin: 18px 0;
   padding: 15px 18px;
